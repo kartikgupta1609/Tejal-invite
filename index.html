@@ -1,0 +1,1779 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>कौस्तुभ &amp; तेजल — बौद्ध मंगल परिणय | Kaustubh &amp; Tejal</title>
+
+  <!-- Google Fonts: Marathi Devanagari & Royal Editorial Latin -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Tiro+Devanagari+Marathi:ital@0;1&family=Yatra+One&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    :root {
+      --burgundy-deep: #3B0A18;
+      --burgundy-velvet: #580F24;
+      --burgundy-dark: #22050D;
+      --ivory-silk: #FCF7EE;
+      --parchment: #F4E9D6;
+      --gold-temple: #D4AF37;
+      --gold-shimmer: #F5D77F;
+      --gold-antique: #AA8020;
+      --emerald-royal: #0F5132;
+      --emerald-rich: #18724B;
+      --sapphire-midnight: #101733;
+      --marigold-saffron: #E89B1C;
+      --ink-warm: #361C22;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background: radial-gradient(circle at top center, #4A0D1E 0%, #24050E 55%, #120207 100%);
+      color: var(--ink-warm);
+      font-family: 'Tiro Devanagari Marathi', 'Cormorant Garamond', Georgia, serif;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      overflow-x: hidden;
+    }
+
+    /* Typography Helpers */
+    .font-yatra { font-family: 'Yatra One', 'Noto Serif Devanagari', serif; }
+    .font-marathi { font-family: 'Tiro Devanagari Marathi', 'Noto Serif Devanagari', serif; }
+    .font-devanagari { font-family: 'Noto Serif Devanagari', serif; }
+    .font-cinzel { font-family: 'Cinzel Decorative', 'Cormorant Garamond', serif; }
+    .font-editorial { font-family: 'Cormorant Garamond', Georgia, serif; }
+    .font-ui { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; }
+
+    /* Mobile App Viewport Shell */
+    .app-shell {
+      position: relative;
+      width: 100%;
+      max-width: 480px;
+      min-height: 100vh;
+      background-color: var(--ivory-silk);
+      box-shadow: 0 0 80px rgba(88, 15, 36, 0.75), 0 0 0 1px rgba(212, 175, 55, 0.28);
+      overflow-x: hidden;
+    }
+
+    /* Textured Surfaces */
+    .velvet-burgundy {
+      background-color: var(--burgundy-deep);
+      background-image:
+        radial-gradient(rgba(245, 215, 127, 0.14) 1px, transparent 1px),
+        radial-gradient(circle at 50% 0%, rgba(130, 24, 54, 0.55) 0%, transparent 70%);
+      background-size: 18px 18px, 100% 100%;
+    }
+
+    .silk-parchment {
+      background-color: var(--ivory-silk);
+      background-image:
+        radial-gradient(rgba(212, 175, 55, 0.08) 1px, transparent 1px),
+        linear-gradient(180deg, rgba(252, 247, 238, 0.96) 0%, rgba(244, 233, 214, 0.92) 100%);
+      background-size: 22px 22px, 100% 100%;
+    }
+
+    .glass-silk-card {
+      background: rgba(252, 247, 238, 0.88);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid rgba(212, 175, 55, 0.52);
+      box-shadow:
+        0 14px 36px rgba(59, 10, 24, 0.1),
+        inset 0 0 0 4px rgba(252, 247, 238, 0.9),
+        inset 0 0 0 5px rgba(212, 175, 55, 0.28);
+    }
+
+    /* Gold Shimmer Text */
+    .gold-foil-text {
+      background: linear-gradient(135deg, #AA8020 0%, #F5D77F 38%, #D4AF37 65%, #9B7218 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    /* Slow Rotating Dharma Chakra */
+    @keyframes spinSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    .spin-dharma {
+      animation: spinSlow 28s linear infinite;
+    }
+    .spin-dharma-med {
+      animation: spinSlow 18s linear infinite;
+    }
+
+    /* Subtle Halo Pulse */
+    @keyframes haloPulse {
+      0%, 100% { opacity: 0.55; transform: scale(1); }
+      50% { opacity: 0.9; transform: scale(1.06); }
+    }
+    .halo-pulse {
+      animation: haloPulse 3.6s ease-in-out infinite;
+    }
+
+    /* ============================================================
+       1. GRAND VELVET ROYAL DOORS (3D PERSPECTIVE)
+       ============================================================ */
+    #royal-doors-overlay {
+      position: fixed;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 100%;
+      max-width: 480px;
+      height: 100vh;
+      height: 100dvh;
+      z-index: 70;
+      perspective: 1400px;
+      overflow: hidden;
+      transition: opacity 0.7s ease 0.85s, visibility 0.7s ease 0.85s;
+    }
+
+    #royal-doors-overlay.doors-parted {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .door-leaf {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 50%;
+      background-color: var(--burgundy-velvet);
+      background-image:
+        radial-gradient(rgba(245, 215, 127, 0.14) 1.1px, transparent 1.1px),
+        linear-gradient(180deg, #3B0A18 0%, #580F24 50%, #310713 100%);
+      background-size: 16px 16px, 100% 100%;
+      transition: transform 1.25s cubic-bezier(0.76, 0, 0.24, 1);
+      box-shadow: inset 0 0 45px rgba(15, 2, 6, 0.65);
+      backface-visibility: hidden;
+    }
+
+    .door-leaf-left {
+      left: 0;
+      transform-origin: left center;
+      border-right: 1.5px solid rgba(212, 175, 55, 0.55);
+    }
+
+    .door-leaf-right {
+      right: 0;
+      transform-origin: right center;
+      border-left: 1.5px solid rgba(212, 175, 55, 0.55);
+    }
+
+    #royal-doors-overlay.doors-parted .door-leaf-left {
+      transform: rotateY(-108deg) translateX(-18%);
+    }
+
+    #royal-doors-overlay.doors-parted .door-leaf-right {
+      transform: rotateY(108deg) translateX(18%);
+    }
+
+    .brass-stud {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 35%, #FFF2C2 0%, #D4AF37 55%, #7B5712 100%);
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.55);
+    }
+
+    .door-seal-wrap {
+      position: absolute;
+      inset: 0;
+      z-index: 75;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      transition: opacity 0.45s ease, transform 0.55s ease;
+    }
+
+    #royal-doors-overlay.doors-parted .door-seal-wrap {
+      opacity: 0;
+      transform: scale(0.88);
+      pointer-events: none;
+    }
+
+    /* ============================================================
+       FLOATING PETALS CANVAS & BLESSING LOTUSES
+       ============================================================ */
+    #petals-canvas {
+      position: fixed;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 100%;
+      max-width: 480px;
+      height: 100vh;
+      pointer-events: none;
+      z-index: 40;
+    }
+
+    @keyframes floatLotusUp {
+      0% { transform: translateY(0) scale(0.6) rotate(0deg); opacity: 0; }
+      15% { opacity: 1; }
+      85% { opacity: 0.9; }
+      100% { transform: translateY(-88vh) scale(1.15) rotate(22deg); opacity: 0; }
+    }
+
+    .blessing-lotus-float {
+      position: fixed;
+      bottom: 24px;
+      z-index: 65;
+      pointer-events: none;
+      animation: floatLotusUp 3.2s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      filter: drop-shadow(0 0 12px rgba(245, 215, 127, 0.85));
+    }
+
+    /* ============================================================
+       PORTRAIT FRAMES & EDITORIAL COLOR GRADING
+       ============================================================ */
+    .jharokha-arch {
+      border-radius: 999px 999px 22px 22px;
+      overflow: hidden;
+      border: 2px solid rgba(212, 175, 55, 0.72);
+      box-shadow:
+        0 18px 42px rgba(34, 5, 13, 0.28),
+        0 0 0 5px rgba(252, 247, 238, 0.9),
+        0 0 0 6.5px rgba(212, 175, 55, 0.38);
+    }
+
+    .grade-natural { filter: none; }
+    .grade-golden { filter: contrast(1.04) saturate(1.14) sepia(0.14) brightness(1.03); }
+    .grade-royal { filter: contrast(1.09) saturate(0.96) sepia(0.08) brightness(0.97); }
+
+    .portrait-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 50% 15%;
+      transition: transform 0.6s ease, filter 0.35s ease;
+    }
+
+    /* ============================================================
+       SCRATCH CARD
+       ============================================================ */
+    .scratch-box {
+      position: relative;
+      width: 100%;
+      max-width: 350px;
+      height: 184px;
+      margin: 0 auto;
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1.5px solid rgba(212, 175, 55, 0.65);
+      box-shadow: 0 14px 36px rgba(59, 10, 24, 0.16);
+      background: linear-gradient(145deg, #FCF7EE 0%, #F4E6CC 100%);
+      user-select: none;
+      -webkit-user-select: none;
+    }
+
+    #scratch-canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      touch-action: none;
+      cursor: crosshair;
+      z-index: 10;
+      transition: opacity 0.65s ease;
+    }
+
+    #scratch-canvas.scratched {
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    /* ============================================================
+       SCROLL REVEAL
+       ============================================================ */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1), transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ============================================================
+       CALENDAR HIGHLIGHTS
+       ============================================================ */
+    .cal-day-btn {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .cal-day-active {
+      transform: scale(1.12);
+      box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.45);
+    }
+
+    /* ============================================================
+       SANGEET TWINKLING STARS
+       ============================================================ */
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.25; }
+      50% { opacity: 1; }
+    }
+    .star-dot {
+      animation: twinkle 2.8s ease-in-out infinite;
+    }
+
+    /* ============================================================
+       STUDIO SETUP DRAWER & LIGHTBOX
+       ============================================================ */
+    #studio-drawer {
+      position: fixed;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      width: 100%;
+      max-width: 390px;
+      background: #1A080E;
+      color: #FCF7EE;
+      z-index: 100;
+      transform: translateX(-105%);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+      box-shadow: 14px 0 45px rgba(0, 0, 0, 0.7);
+      display: flex;
+      flex-direction: column;
+    }
+    #studio-drawer.open {
+      transform: translateX(0);
+    }
+
+    #lightbox-modal {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 3, 7, 0.94);
+      backdrop-filter: blur(8px);
+      z-index: 110;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    #lightbox-modal.open {
+      display: flex;
+    }
+
+    #toast-msg {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: #2A0711;
+      color: #F5D77F;
+      border: 1px solid rgba(212, 175, 55, 0.55);
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 12px;
+      z-index: 130;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s ease, transform 0.3s ease;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.5);
+      white-space: nowrap;
+    }
+    #toast-msg.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ============================================================
+       FLOATING TOP BAR (Language Toggle + Audio + Studio Setup)
+       ============================================================ -->
+  <div class="fixed top-3 left-1/2 -translate-x-1/2 w-full max-w-[480px] px-3 z-[85] flex items-center justify-between pointer-events-none">
+    <!-- Discreet Studio Setup Pill (Stripped on Client Export) -->
+    <button id="studio-setup-btn" onclick="toggleStudioDrawer(true)"
+      class="pointer-events-auto flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#24050E]/90 hover:bg-[#3B0A18] text-[#F5D77F] border border-[#D4AF37]/50 shadow-lg backdrop-blur-md text-[11px] font-ui font-medium tracking-wide transition active:scale-95">
+      <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M6.827 6.175A2.31 2.31 0 015.186 7.23c-.38.054-.757.112-1.134.175C2.999 7.58 2.25 8.507 2.25 9.574V18a2.25 2.25 0 002.25 2.25h15A2.25 2.25 0 0021.75 18V9.574c0-1.067-.75-1.994-1.802-2.169a47.865 47.865 0 00-1.134-.175 2.31 2.31 0 01-1.64-1.055l-.822-1.316a2.192 2.192 0 00-1.736-1.039 48.774 48.774 0 00-5.232 0 2.192 2.192 0 00-1.736 1.039l-.821 1.316z" />
+        <path stroke-linecap="round" stroke-linejoin="round" d="M16.5 12.75a4.5 4.5 0 11-9 0 4.5 4.5 0 019 0z" />
+      </svg>
+      <span>Studio Setup</span>
+    </button>
+
+    <!-- Right Controls: Language Pill + Audio Mute/Unmute -->
+    <div class="pointer-events-auto flex items-center gap-2 ml-auto">
+      <button id="lang-toggle-btn" onclick="toggleLanguage()"
+        class="px-3 py-1.5 rounded-full bg-[#24050E]/90 hover:bg-[#3B0A18] text-[#F5D77F] border border-[#D4AF37]/55 shadow-lg backdrop-blur-md text-[11px] font-ui font-semibold tracking-wide transition active:scale-95">
+        मराठी / EN
+      </button>
+
+      <button id="audio-btn" onclick="toggleAudio()" aria-label="Toggle Ambient Sound"
+        class="w-8 h-8 rounded-full bg-[#24050E]/90 hover:bg-[#3B0A18] text-[#F5D77F] border border-[#D4AF37]/55 shadow-lg backdrop-blur-md flex items-center justify-center transition active:scale-95">
+        <svg id="audio-off-icon" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 9.75L19.5 12m0 0l2.25 2.25M19.5 12l2.25-2.25M19.5 12l-2.25 2.25m-10.5-6l4.72-4.72a.75.75 0 011.28.531V19.94a.75.75 0 01-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.506-1.938-1.354A9.01 9.01 0 012.25 12c0-.83.112-1.633.322-2.395C2.806 8.757 3.63 8.25 4.51 8.25H6.75z" />
+        </svg>
+        <svg id="audio-on-icon" class="hidden w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M19.114 5.636a9 9 0 010 12.728M16.463 8.288a5.25 5.25 0 010 7.424M6.75 8.25l4.72-4.72a.75.75 0 011.28.53v15.88a.75.75 0 01-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.507-1.938-1.354A9.01 9.01 0 012.25 12c0-.83.112-1.633.322-2.396C2.806 8.756 3.63 8.25 4.51 8.25H6.75z" />
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       BUILT-IN STUDIO SETUP DRAWER (Stripped on Export)
+       ============================================================ -->
+  <aside id="studio-drawer" class="font-ui" aria-label="Studio Setup Drawer">
+    <div class="flex items-center justify-between px-5 py-4 border-b border-[#D4AF37]/25 bg-[#2A0913]">
+      <div>
+        <h2 class="text-sm font-semibold tracking-wider uppercase text-[#F5D77F]">Studio Setup</h2>
+        <p class="text-[11px] text-[#E6D7C3]/75">Attach real portraits &amp; export for GitHub Pages</p>
+      </div>
+      <button onclick="toggleStudioDrawer(false)" class="p-2 rounded-lg hover:bg-white/10 text-[#F5D77F]" aria-label="Close Studio Drawer">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="flex-1 overflow-y-auto px-5 py-4 space-y-5 text-xs">
+      <!-- Batch Upload -->
+      <div class="p-3.5 rounded-xl bg-gradient-to-br from-[#3B0A18] to-[#24060E] border border-[#D4AF37]/40 space-y-2">
+        <p class="text-[11px] font-semibold uppercase tracking-wider text-[#F5D77F]">Quick Batch Upload</p>
+        <p class="text-[11px] text-[#E6D7C3]/80 leading-relaxed">
+          Select all 3 studio JPGs at once (<span class="text-[#F5D77F]">WA0078, WA0074, WA0079</span>) to auto-assign them by filename or order.
+        </p>
+        <label class="mt-1 w-full cursor-pointer flex items-center justify-center gap-2 py-2.5 px-3 rounded-lg bg-[#D4AF37] hover:bg-[#E5C152] text-[#24050E] font-semibold text-xs transition">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5m-13.5-9L12 3m0 0l4.5 4.5M12 3v13.5" />
+          </svg>
+          <span>Upload All 3 Photos at Once</span>
+          <input type="file" accept="image/*" multiple class="hidden" onchange="handleBatchUpload(event)" />
+        </label>
+      </div>
+
+      <!-- Individual 3 Photo Slots -->
+      <section class="space-y-2.5">
+        <h3 class="text-[11px] font-semibold uppercase tracking-widest text-[#D4AF37]">Individual Portrait Slots</h3>
+
+        <label class="cursor-pointer flex items-center justify-between p-3 rounded-xl bg-white/5 hover:bg-white/10 border border-[#D4AF37]/30 transition">
+          <div>
+            <p class="font-medium text-[#FCF7EE]">1. Hero Couple Portrait</p>
+            <p class="text-[10px] text-[#E6D7C3]/65" id="slot-status-hero">Default: ./IMG-20261202-WA0078.jpg</p>
+          </div>
+          <span class="px-2.5 py-1 rounded-md bg-[#D4AF37]/20 text-[#F5D77F] text-[10px] font-semibold">Choose</span>
+          <input id="input-hero" type="file" accept="image/*" class="hidden" onchange="handleSingleUpload(event, 'hero')" />
+        </label>
+
+        <label class="cursor-pointer flex items-center justify-between p-3 rounded-xl bg-white/5 hover:bg-white/10 border border-[#D4AF37]/30 transition">
+          <div>
+            <p class="font-medium text-[#FCF7EE]">2. Bride Tejal Solo Portrait</p>
+            <p class="text-[10px] text-[#E6D7C3]/65" id="slot-status-bride">Default: ./IMG-20261202-WA0074.jpg</p>
+          </div>
+          <span class="px-2.5 py-1 rounded-md bg-[#D4AF37]/20 text-[#F5D77F] text-[10px] font-semibold">Choose</span>
+          <input id="input-bride" type="file" accept="image/*" class="hidden" onchange="handleSingleUpload(event, 'bride')" />
+        </label>
+
+        <label class="cursor-pointer flex items-center justify-between p-3 rounded-xl bg-white/5 hover:bg-white/10 border border-[#D4AF37]/30 transition">
+          <div>
+            <p class="font-medium text-[#FCF7EE]">3. Save-the-Date Couple Portrait</p>
+            <p class="text-[10px] text-[#E6D7C3]/65" id="slot-status-save">Default: ./IMG-20261202-WA0079.jpg</p>
+          </div>
+          <span class="px-2.5 py-1 rounded-md bg-[#D4AF37]/20 text-[#F5D77F] text-[10px] font-semibold">Choose</span>
+          <input id="input-save" type="file" accept="image/*" class="hidden" onchange="handleSingleUpload(event, 'save')" />
+        </label>
+      </section>
+
+      <!-- Color Grading & Face Framing -->
+      <section class="space-y-3 pt-2 border-t border-white/10">
+        <h3 class="text-[11px] font-semibold uppercase tracking-widest text-[#D4AF37]">Editorial Grading &amp; Face Framing</h3>
+        <div>
+          <label class="block text-[11px] text-[#E6D7C3]/75 mb-1.5">Color Grade Filter</label>
+          <select id="grade-select" onchange="setPhotoGrade(this.value)"
+            class="w-full bg-[#2B0C16] border border-[#D4AF37]/40 rounded-lg px-3 py-2 text-xs text-[#FCF7EE] outline-none">
+            <option value="grade-natural">Original Natural</option>
+            <option value="grade-golden">Golden Hour Glow</option>
+            <option value="grade-royal">Royal Cinema</option>
+          </select>
+        </div>
+
+        <div class="space-y-2">
+          <div>
+            <div class="flex justify-between text-[11px] text-[#E6D7C3]/80 mb-1">
+              <span>Hero Face Framing (Top-Bottom)</span>
+              <span id="val-pos-hero">15%</span>
+            </div>
+            <input type="range" min="0" max="50" value="15" oninput="setPhotoPos('hero', this.value)" class="w-full accent-[#D4AF37]" />
+          </div>
+          <div>
+            <div class="flex justify-between text-[11px] text-[#E6D7C3]/80 mb-1">
+              <span>Bride Solo Framing (Top-Bottom)</span>
+              <span id="val-pos-bride">15%</span>
+            </div>
+            <input type="range" min="0" max="50" value="15" oninput="setPhotoPos('bride', this.value)" class="w-full accent-[#D4AF37]" />
+          </div>
+          <div>
+            <div class="flex justify-between text-[11px] text-[#E6D7C3]/80 mb-1">
+              <span>Save-the-Date Framing (Top-Bottom)</span>
+              <span id="val-pos-save">15%</span>
+            </div>
+            <input type="range" min="0" max="50" value="15" oninput="setPhotoPos('save', this.value)" class="w-full accent-[#D4AF37]" />
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- GitHub Export Buttons -->
+    <div class="p-4 border-t border-[#D4AF37]/25 bg-[#2A0913] space-y-2.5">
+      <button onclick="exportHTML(true)"
+        class="w-full py-2.5 px-3 rounded-xl bg-gradient-to-r from-[#D4AF37] via-[#F5D77F] to-[#D4AF37] text-[#24050E] font-semibold text-[11px] tracking-wide uppercase shadow-lg hover:brightness-105 active:scale-[0.98] transition">
+        Download Self-Contained index.html (Photos Baked In)
+      </button>
+      <button onclick="exportHTML(false)"
+        class="w-full py-2.5 px-3 rounded-xl bg-white/10 hover:bg-white/15 text-[#F5D77F] border border-[#D4AF37]/45 font-semibold text-[11px] tracking-wide uppercase active:scale-[0.98] transition">
+        Download Lightweight index.html (Uses Folder JPGs)
+      </button>
+    </div>
+  </aside>
+
+  <!-- Full-Screen Editorial Lightbox -->
+  <div id="lightbox-modal" onclick="closeLightbox()">
+    <button onclick="closeLightbox()" aria-label="Close Lightbox"
+      class="absolute top-5 right-5 w-10 h-10 rounded-full bg-white/10 hover:bg-white/20 text-[#F5D77F] flex items-center justify-center border border-[#D4AF37]/40">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+      </svg>
+    </button>
+    <img id="lightbox-img" src="" alt="Couple Portrait" class="max-w-full max-h-[85vh] rounded-2xl border border-[#D4AF37]/50 shadow-2xl object-contain" onclick="event.stopPropagation()" />
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast-msg">Done</div>
+
+  <!-- Floating Lotus/Rose Petals Canvas -->
+  <canvas id="petals-canvas"></canvas>
+
+  <!-- ============================================================
+       MAIN MOBILE APP SHELL (max-width 480px)
+       ============================================================ -->
+  <main class="app-shell">
+
+    <!-- ==========================================================
+         1. GRAND VELVET ROYAL DOORS ENTRY SCREEN
+         ========================================================== -->
+    <section id="royal-doors-overlay" aria-label="Royal Buddhist Wedding Gateway">
+      <!-- Left Velvet Door -->
+      <div class="door-leaf door-leaf-left flex flex-col justify-between p-4">
+        <div class="flex justify-between pt-10 px-1.5">
+          <span class="brass-stud"></span>
+          <span class="brass-stud"></span>
+        </div>
+        <!-- Gold Filigree Inner Frame -->
+        <div class="flex-1 my-4 border border-[#D4AF37]/30 rounded-sm relative overflow-hidden">
+          <div class="absolute inset-2 border border-[#D4AF37]/15"></div>
+        </div>
+        <div class="flex justify-between pb-3 px-1.5">
+          <span class="brass-stud"></span>
+          <span class="brass-stud"></span>
+        </div>
+      </div>
+
+      <!-- Right Velvet Door -->
+      <div class="door-leaf door-leaf-right flex flex-col justify-between p-4">
+        <div class="flex justify-between pt-10 px-1.5">
+          <span class="brass-stud"></span>
+          <span class="brass-stud"></span>
+        </div>
+        <div class="flex-1 my-4 border border-[#D4AF37]/30 rounded-sm relative overflow-hidden">
+          <div class="absolute inset-2 border border-[#D4AF37]/15"></div>
+        </div>
+        <div class="flex justify-between pb-3 px-1.5">
+          <span class="brass-stud"></span>
+          <span class="brass-stud"></span>
+        </div>
+      </div>
+
+      <!-- Center Spinning Dharma Chakra Medallion & Tap To Open -->
+      <div class="door-seal-wrap text-center">
+        <p class="font-marathi text-[#F5D77F] text-sm tracking-[0.18em] mb-2" data-i18n="namo">॥ नमो बुध्दाय ॥</p>
+        <p class="font-yatra text-[#FCF7EE] text-3xl tracking-wide drop-shadow-md" data-i18n="mangalParinay">मंगल परिणय</p>
+        <p class="font-marathi text-[#F5D77F]/90 text-sm tracking-widest mt-1 mb-7" data-i18n="familiesShort">लोखंडे 🤝 तायडे</p>
+
+        <!-- Spinning Golden Dharma Chakra Wax Seal Button -->
+        <button onclick="openRoyalDoors()" aria-label="Tap to open invitation"
+          class="group relative w-44 h-44 rounded-full bg-gradient-to-br from-[#4D0C1F] via-[#3B0A18] to-[#22050D] border-2 border-[#D4AF37] shadow-[0_0_50px_rgba(212,175,55,0.42),inset_0_0_24px_rgba(212,175,55,0.28)] flex flex-col items-center justify-center transition transform hover:scale-105 active:scale-95">
+          <!-- Rotating 24-Spoke Dharma Chakra SVG -->
+          <svg class="w-32 h-32 text-[#F5D77F] spin-dharma-med drop-shadow-[0_0_10px_rgba(245,215,127,0.55)]" viewBox="0 0 100 100" fill="none" stroke="currentColor">
+            <circle cx="50" cy="50" r="44" stroke-width="2.2" />
+            <circle cx="50" cy="50" r="37" stroke-width="1.2" stroke-opacity="0.7" />
+            <circle cx="50" cy="50" r="10" stroke-width="2" />
+            <circle cx="50" cy="50" r="3.5" fill="currentColor" />
+            <!-- 8 Principal + 8 Secondary Spokes -->
+            <g stroke-width="1.6" stroke-linecap="round">
+              <line x1="50" y1="13" x2="50" y2="40" />
+              <line x1="50" y1="60" x2="50" y2="87" />
+              <line x1="13" y1="50" x2="40" y2="50" />
+              <line x1="60" y1="50" x2="87" y2="50" />
+              <line x1="23.8" y1="23.8" x2="42.9" y2="42.9" />
+              <line x1="57.1" y1="57.1" x2="76.2" y2="76.2" />
+              <line x1="76.2" y1="23.8" x2="57.1" y2="42.9" />
+              <line x1="42.9" y1="57.1" x2="23.8" y2="76.2" />
+            </g>
+            <g stroke-width="1" stroke-opacity="0.75">
+              <line x1="35.8" y1="15.8" x2="46.2" y2="40.8" />
+              <line x1="53.8" y1="59.2" x2="64.2" y2="84.2" />
+              <line x1="64.2" y1="15.8" x2="53.8" y2="40.8" />
+              <line x1="46.2" y1="59.2" x2="35.8" y2="84.2" />
+              <line x1="15.8" y1="35.8" x2="40.8" y2="46.2" />
+              <line x1="59.2" y1="53.8" x2="84.2" y2="64.2" />
+              <line x1="84.2" y1="35.8" x2="59.2" y2="46.2" />
+              <line x1="40.8" y1="53.8" x2="15.8" y2="64.2" />
+            </g>
+          </svg>
+        </button>
+
+        <button onclick="openRoyalDoors()"
+          class="mt-8 px-7 py-3 rounded-full bg-gradient-to-r from-[#D4AF37] via-[#F5D77F] to-[#D4AF37] text-[#2B0610] font-ui font-bold text-xs tracking-[0.14em] shadow-[0_10px_28px_rgba(0,0,0,0.5)] hover:brightness-105 active:scale-95 transition flex items-center gap-2">
+          <span class="w-2 h-2 rounded-full bg-[#3B0A18] animate-ping"></span>
+          <span data-i18n="tapToOpen">उघडण्यासाठी टॅप करा • TAP TO OPEN</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         2. BUDDHIST BLESSING & COUPLE HERO SECTION
+         ========================================================== -->
+    <section class="velvet-burgundy text-[#FCF7EE] pt-16 pb-12 px-5 text-center relative overflow-hidden">
+      <!-- Bodhi Leaf Corner Filigree SVGs -->
+      <svg class="absolute top-12 left-3 w-12 h-12 text-[#D4AF37]/30 pointer-events-none" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.4">
+        <path d="M12 52 C14 26 28 12 52 10 C48 34 34 48 12 52 Z" />
+        <path d="M12 52 L44 18" />
+      </svg>
+      <svg class="absolute top-12 right-3 w-12 h-12 text-[#D4AF37]/30 scale-x-[-1] pointer-events-none" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.4">
+        <path d="M12 52 C14 26 28 12 52 10 C48 34 34 48 12 52 Z" />
+        <path d="M12 52 L44 18" />
+      </svg>
+
+      <!-- Serene Meditating Buddha Minimalist Gold-Foil SVG with Halo -->
+      <div class="relative w-28 h-28 mx-auto mb-3 flex items-center justify-center">
+        <div class="absolute inset-1 rounded-full bg-[#D4AF37]/20 blur-md halo-pulse"></div>
+        <svg class="relative w-24 h-24 text-[#F5D77F]" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <!-- Golden Halo -->
+          <circle cx="50" cy="34" r="22" stroke="#D4AF37" stroke-opacity="0.65" stroke-dasharray="3 3" />
+          <!-- Ushnisha & Head -->
+          <path d="M46 18 C46 14 54 14 54 18" />
+          <circle cx="50" cy="27" r="9" />
+          <!-- Serene Closed Eyes & Smile -->
+          <path d="M46 27 Q47.5 28.5 49 27" stroke-width="1.2" />
+          <path d="M51 27 Q52.5 28.5 54 27" stroke-width="1.2" />
+          <path d="M48.5 31 Q50 32.2 51.5 31" stroke-width="1.2" />
+          <!-- Shoulders & Robe -->
+          <path d="M35 46 C38 39 44 37 50 37 C56 37 62 39 65 46" />
+          <path d="M35 46 C31 54 32 62 38 66 L62 66 C68 62 69 54 65 46" />
+          <!-- Meditating Hands (Dhyana Mudra) -->
+          <path d="M41 58 C45 62 55 62 59 58" />
+          <!-- Lotus Throne Base -->
+          <path d="M22 72 C32 65 68 65 78 72 C68 79 32 79 22 72 Z" stroke="#D4AF37" />
+          <path d="M32 75 C40 82 60 82 68 75" stroke="#D4AF37" />
+        </svg>
+      </div>
+
+      <p class="font-marathi text-[#F5D77F] text-base tracking-[0.16em]" data-i18n="namo">॥ नमो बुध्दाय ॥</p>
+      <p class="font-marathi text-[#FCF7EE]/90 text-sm tracking-[0.14em] mt-1.5" data-i18n="triratna">प्रज्ञा! शील!! करुणा!!!</p>
+      <p class="font-marathi text-[#D4AF37] text-xs tracking-[0.2em] mt-1" data-i18n="bhavatu">॥ भवतु सब्ब मंगलम् ॥</p>
+
+      <!-- Divider with Golden Lotus -->
+      <div class="flex items-center justify-center gap-3 my-5">
+        <span class="h-[1px] w-14 bg-gradient-to-r from-transparent to-[#D4AF37]"></span>
+        <svg class="w-6 h-6 text-[#F5D77F]" viewBox="0 0 32 32" fill="currentColor">
+          <path d="M16 5 C13 11 13 17 16 22 C19 17 19 11 16 5 Z M16 22 C10 20 6 15 6 10 C10 12 13 16 16 22 Z M16 22 C22 20 26 15 26 10 C22 12 19 16 16 22 Z M9 24 C13 26 19 26 23 24" />
+        </svg>
+        <span class="h-[1px] w-14 bg-gradient-to-l from-transparent to-[#D4AF37]"></span>
+      </div>
+
+      <p class="font-marathi text-[#F5D77F] text-sm tracking-[0.16em]" data-i18n="cordialInvite">सस्नेह निमंत्रण • मंगल परिणय</p>
+      <h1 class="font-yatra text-4xl sm:text-[42px] gold-foil-text tracking-wide mt-2 leading-tight" data-i18n="coupleHeroNames">
+        कौस्तुभ &amp; तेजल
+      </h1>
+      <p class="font-marathi text-[#FCF7EE]/85 text-sm tracking-[0.18em] mt-1.5" data-i18n="familiesShort">लोखंडे 🤝 तायडे</p>
+
+      <!-- HERO REAL COUPLE PORTRAIT (Slot 1: WA0078) -->
+      <div class="mt-7 max-w-[330px] mx-auto">
+        <div class="jharokha-arch relative aspect-[3/4] bg-[#2A0711]">
+          <img id="img-hero" src="./IMG-20261202-WA0078.jpg" alt="Kaustubh & Tejal Wedding Portrait"
+            class="portrait-img grade-natural cursor-pointer"
+            onclick="openLightbox(this.src)"
+            onerror="showPhotoFallback('hero')" />
+          <!-- Luxury Fallback Card if local JPG not in preview -->
+          <div id="fallback-hero" class="hidden absolute inset-0 velvet-burgundy flex flex-col items-center justify-center p-6 text-center">
+            <svg class="w-10 h-10 text-[#F5D77F] mb-3" fill="none" stroke="currentColor" stroke-width="1.4" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 15.75l5.159-5.159a2.25 2.25 0 013.182 0l5.159 5.159m-1.5-1.5l1.409-1.409a2.25 2.25 0 013.182 0l2.909 2.909m-18 3.75h16.5a1.5 1.5 0 001.5-1.5V6a1.5 1.5 0 00-1.5-1.5H3.75A1.5 1.5 0 002.25 6v12a1.5 1.5 0 001.5 1.5z" />
+            </svg>
+            <p class="font-ui text-xs font-semibold text-[#F5D77F] uppercase tracking-wider">Hero Couple Portrait</p>
+            <p class="font-ui text-[11px] text-[#FCF7EE]/70 mt-1">IMG-20261202-WA0078.jpg</p>
+            <button onclick="triggerSlotUpload('hero')" class="mt-4 px-4 py-2 rounded-full bg-[#D4AF37] text-[#24050E] font-ui font-semibold text-[11px] shadow-md hover:brightness-105">
+              Attach Photo
+            </button>
+          </div>
+          <!-- Subtle Bottom Emerald & Gold Ribbon -->
+          <div class="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-[#22050D]/90 to-transparent pointer-events-none"></div>
+          <div class="absolute bottom-3 inset-x-0 text-center pointer-events-none">
+            <span class="inline-block px-3.5 py-1 rounded-full bg-[#0F5132]/85 border border-[#D4AF37]/60 text-[#F5D77F] font-ui text-[10px] tracking-[0.18em] uppercase" data-i18n="heroDateBadge">
+              २३ डिसेंबर २०२६ • जळगाव
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         3. COUPLE & FAMILY LINEAGE SECTION
+         ========================================================== -->
+    <section class="silk-parchment px-5 py-12 text-center reveal">
+      <div class="glass-silk-card rounded-3xl p-6 space-y-6">
+        <!-- Groom Block -->
+        <div>
+          <span class="inline-block px-3 py-0.5 rounded-full bg-[#3B0A18]/10 text-[#580F24] font-ui text-[10px] font-semibold tracking-[0.18em] uppercase" data-i18n="groomTag">वर</span>
+          <h2 class="font-yatra text-3xl text-[#3B0A18] mt-1.5" data-i18n="groomName">उपासक आयु. कौस्तुभ</h2>
+          <p class="font-marathi text-[#4A252E] text-[15px] leading-relaxed mt-2" data-i18n="groomParents">
+            आयु. विशाखा रविंद्र लोखंडे (रा. यवतमाळ) यांचे चिरंजीव
+          </p>
+          <p class="font-marathi text-[#7A525B] text-[13.5px] mt-1" data-i18n="groomGrandparents">
+            का. जिजाबाई व का. जयराम लोखंडे यांचा नातू
+          </p>
+        </div>
+
+        <!-- Sacred Lotus & Emerald Divider -->
+        <div class="flex items-center justify-center gap-3">
+          <span class="h-[1px] flex-1 bg-gradient-to-r from-transparent via-[#D4AF37]/70 to-transparent"></span>
+          <span class="w-9 h-9 rounded-full bg-[#0F5132] text-[#F5D77F] border border-[#D4AF37] flex items-center justify-center shadow-md font-editorial italic text-lg">&amp;</span>
+          <span class="h-[1px] flex-1 bg-gradient-to-r from-transparent via-[#D4AF37]/70 to-transparent"></span>
+        </div>
+
+        <!-- Bride Block with Real Solo Portrait (Slot 2: WA0074) -->
+        <div>
+          <span class="inline-block px-3 py-0.5 rounded-full bg-[#0F5132]/12 text-[#0F5132] font-ui text-[10px] font-semibold tracking-[0.18em] uppercase" data-i18n="brideTag">वधू</span>
+          <h2 class="font-yatra text-3xl text-[#3B0A18] mt-1.5" data-i18n="brideName">उपासिका आयु. तेजल</h2>
+          <p class="font-marathi text-[#4A252E] text-[15px] leading-relaxed mt-2" data-i18n="brideParents">
+            आयु. प्रा. डॉ. सुषमा विश्वरत्न तायडे (रा. जळगाव) यांची सुकन्या
+          </p>
+          <p class="font-marathi text-[#7A525B] text-[13.5px] mt-1" data-i18n="brideGrandparents">
+            आयु. चंद्रभागा व का. वसंतराव तायडे यांची नात
+          </p>
+
+          <!-- Bride Tejal Arched Portrait -->
+          <div class="mt-5 max-w-[230px] mx-auto">
+            <div class="jharokha-arch relative aspect-[3/4] bg-[#2A0711]">
+              <img id="img-bride" src="./IMG-20261202-WA0074.jpg" alt="Bride Tejal Portrait"
+                class="portrait-img grade-natural cursor-pointer"
+                onclick="openLightbox(this.src)"
+                onerror="showPhotoFallback('bride')" />
+              <div id="fallback-bride" class="hidden absolute inset-0 velvet-burgundy flex flex-col items-center justify-center p-4 text-center">
+                <p class="font-ui text-[11px] font-semibold text-[#F5D77F] uppercase">Bride Portrait</p>
+                <p class="font-ui text-[10px] text-[#FCF7EE]/70 mt-0.5">WA0074.jpg</p>
+                <button onclick="triggerSlotUpload('bride')" class="mt-3 px-3.5 py-1.5 rounded-full bg-[#D4AF37] text-[#24050E] font-ui font-semibold text-[10px]">
+                  Attach Photo
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         4. INTERACTIVE METALLIC GOLD-FOIL SCRATCH CARD
+         ========================================================== -->
+    <section class="velvet-burgundy px-5 py-12 text-center text-[#FCF7EE] reveal">
+      <p class="font-ui text-[11px] font-semibold tracking-[0.22em] text-[#F5D77F] uppercase" data-i18n="scratchEyebrow">शुभमुहूर्त • SAVE THE DATE</p>
+      <h2 class="font-yatra text-2xl text-[#FCF7EE] mt-1.5 mb-6" data-i18n="scratchHeading">तारीख पाहण्यासाठी स्क्रॅच करा</h2>
+
+      <div class="scratch-box" id="scratch-box">
+        <!-- Revealed Underneath -->
+        <div class="absolute inset-2.5 border border-[#D4AF37]/60 rounded-xl flex flex-col items-center justify-center px-3 bg-[#FCF7EE]">
+          <span class="font-ui text-[10px] font-semibold tracking-[0.24em] text-[#0F5132] uppercase" data-i18n="scratchSub">मंगल परिणय दिवस</span>
+          <div class="font-yatra text-3xl text-[#3B0A18] tracking-widest my-1.5" data-i18n="scratchDateBig">२३ • १२ • २०२६</div>
+          <span class="font-marathi text-sm font-medium text-[#AA8020]" data-i18n="scratchDayFull">बुधवार, २३ डिसेंबर २०२६</span>
+        </div>
+        <!-- Brushed Gold Foil Canvas -->
+        <canvas id="scratch-canvas"></canvas>
+      </div>
+
+      <button id="scratch-btn" onclick="toggleScratch()"
+        class="mt-4 text-xs font-ui tracking-wider text-[#F5D77F] underline underline-offset-4 hover:text-white transition" data-i18n="revealDateBtn">
+        तारीख उघडा / Reveal Date
+      </button>
+    </section>
+
+    <!-- ==========================================================
+         5. INTERACTIVE DECEMBER 2026 CALENDAR & LIVE COUNTDOWN
+         ========================================================== -->
+    <section class="silk-parchment px-5 py-12 text-center reveal">
+      <p class="font-ui text-[11px] font-semibold tracking-[0.22em] text-[#0F5132] uppercase" data-i18n="calEyebrow">डिसेंबर २०२६ • DECEMBER 2026</p>
+      <h2 class="font-yatra text-2xl text-[#3B0A18] mt-1" data-i18n="calHeading">सोहळ्याच्या तारखा</h2>
+
+      <!-- Calendar Card -->
+      <div class="glass-silk-card rounded-3xl p-5 mt-5">
+        <div class="grid grid-cols-7 gap-1 font-ui text-[11px] font-semibold text-[#AA8020] mb-2">
+          <span>S</span><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span>
+        </div>
+        <!-- Dec 1, 2026 is Tuesday (2 empty slots for Sun, Mon) -->
+        <div id="dec-calendar-grid" class="grid grid-cols-7 gap-y-2 items-center justify-items-center font-ui text-xs text-[#361C22]"></div>
+
+        <!-- Selected Date Event Summary -->
+        <div id="cal-event-preview" class="mt-5 p-3.5 rounded-2xl bg-[#3B0A18] text-[#FCF7EE] border border-[#D4AF37]/50 text-left transition">
+          <div class="flex items-center justify-between">
+            <span id="cal-ev-badge" class="text-[10px] font-ui font-semibold uppercase tracking-widest text-[#F5D77F]">२३ डिसेंबर २०२६</span>
+            <span class="text-[10px] font-ui text-[#FCF7EE]/70" data-i18n="tapDatesHint">२२, २३, २५ वर टॅप करा</span>
+          </div>
+          <h4 id="cal-ev-title" class="font-yatra text-lg text-[#FCF7EE] mt-1">हळदी व मंगल परिणय</h4>
+          <p id="cal-ev-desc" class="font-marathi text-xs text-[#F5D77F]/90 mt-0.5">सकाळी ८:०० (हळदी) • सायंकाळी ७:०० (मंगल परिणय) — समर्थ लॉन, जळगाव</p>
+        </div>
+      </div>
+
+      <!-- Live Countdown to Dec 23, 2026 7:00 PM IST -->
+      <div class="mt-6 rounded-3xl velvet-burgundy p-5 text-[#FCF7EE] border border-[#D4AF37]/45 shadow-lg">
+        <p class="font-ui text-[10px] tracking-[0.24em] text-[#F5D77F] uppercase" data-i18n="countdownTitle">मंगल परिणयासाठी उर्वरित वेळ</p>
+        <div class="grid grid-cols-4 gap-2 mt-3.5">
+          <div class="rounded-xl bg-white/5 border border-[#D4AF37]/35 py-2.5">
+            <div id="cd-d" class="font-cinzel text-2xl font-bold text-[#F5D77F]">00</div>
+            <div class="font-ui text-[9px] tracking-widest text-[#FCF7EE]/75 mt-0.5" data-i18n="cdDays">दिवस</div>
+          </div>
+          <div class="rounded-xl bg-white/5 border border-[#D4AF37]/35 py-2.5">
+            <div id="cd-h" class="font-cinzel text-2xl font-bold text-[#F5D77F]">00</div>
+            <div class="font-ui text-[9px] tracking-widest text-[#FCF7EE]/75 mt-0.5" data-i18n="cdHours">तास</div>
+          </div>
+          <div class="rounded-xl bg-white/5 border border-[#D4AF37]/35 py-2.5">
+            <div id="cd-m" class="font-cinzel text-2xl font-bold text-[#F5D77F]">00</div>
+            <div class="font-ui text-[9px] tracking-widest text-[#FCF7EE]/75 mt-0.5" data-i18n="cdMins">मिनिटे</div>
+          </div>
+          <div class="rounded-xl bg-white/5 border border-[#D4AF37]/35 py-2.5">
+            <div id="cd-s" class="font-cinzel text-2xl font-bold text-[#F5D77F]">00</div>
+            <div class="font-ui text-[9px] tracking-widest text-[#FCF7EE]/75 mt-0.5" data-i18n="cdSecs">सेकंद</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Save-the-Date Real Couple Portrait (Slot 3: WA0079) -->
+      <div class="mt-8 max-w-[330px] mx-auto">
+        <div class="jharokha-arch relative aspect-[3/4] bg-[#2A0711]">
+          <img id="img-save" src="./IMG-20261202-WA0079.jpg" alt="Kaustubh & Tejal Save The Date"
+            class="portrait-img grade-natural cursor-pointer"
+            onclick="openLightbox(this.src)"
+            onerror="showPhotoFallback('save')" />
+          <div id="fallback-save" class="hidden absolute inset-0 velvet-burgundy flex flex-col items-center justify-center p-6 text-center">
+            <p class="font-ui text-xs font-semibold text-[#F5D77F] uppercase tracking-wider">Save-the-Date Portrait</p>
+            <p class="font-ui text-[11px] text-[#FCF7EE]/70 mt-1">IMG-20261202-WA0079.jpg</p>
+            <button onclick="triggerSlotUpload('save')" class="mt-4 px-4 py-2 rounded-full bg-[#D4AF37] text-[#24050E] font-ui font-semibold text-[11px]">
+              Attach Photo
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         6. 4 THEMED CEREMONY SCHEDULE CARDS (.ics Calendar Export)
+         ========================================================== -->
+    <section class="silk-parchment px-5 pb-12 space-y-5">
+      <div class="text-center reveal">
+        <p class="font-ui text-[11px] font-semibold tracking-[0.22em] text-[#AA8020] uppercase" data-i18n="eventsEyebrow">विवाह सोहळा कार्यक्रम</p>
+        <h2 class="font-yatra text-3xl text-[#3B0A18] mt-1" data-i18n="eventsHeading">मंगल कार्यक्रम</h2>
+      </div>
+
+      <!-- EVENT 1: SANGEET (Midnight Sapphire Indigo) -->
+      <article class="relative rounded-3xl overflow-hidden bg-[#101733] text-[#FCF7EE] p-6 border border-[#D4AF37]/55 shadow-xl reveal">
+        <!-- Twinkling Stars & Gold Chandelier SVG -->
+        <svg class="absolute top-0 right-4 w-20 h-20 text-[#F5D77F]/65 pointer-events-none" viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="1.3">
+          <line x1="40" y1="0" x2="40" y2="18" />
+          <path d="M20 26 Q40 42 60 26" />
+          <path d="M28 22 Q40 32 52 22" />
+          <circle cx="20" cy="26" r="2" fill="currentColor" />
+          <circle cx="40" cy="34" r="2.5" fill="currentColor" />
+          <circle cx="60" cy="26" r="2" fill="currentColor" />
+          <circle cx="14" cy="12" r="1.2" fill="currentColor" class="star-dot" />
+          <circle cx="68" cy="14" r="1.4" fill="currentColor" class="star-dot" style="animation-delay:0.9s" />
+        </svg>
+        <span class="inline-block px-3 py-0.5 rounded-full bg-[#D4AF37]/20 text-[#F5D77F] font-ui text-[10px] font-semibold tracking-widest uppercase">01 • SANGEET</span>
+        <h3 class="font-yatra text-2xl text-[#F5D77F] mt-2" data-i18n="ev1Title">संगीत समारंभ</h3>
+        <p class="font-marathi text-base text-[#FCF7EE] mt-2" data-i18n="ev1Date">मंगळवार, २२ डिसेंबर २०२६</p>
+        <p class="font-marathi text-sm text-[#F5D77F]/90 mt-0.5" data-i18n="ev1Time">सायंकाळी ६.०० वाजता</p>
+        <button onclick="downloadICS('sangeet')" class="mt-4 inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-white/10 hover:bg-white/20 border border-[#D4AF37]/50 text-[#F5D77F] font-ui text-[11px] font-medium transition">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5" /></svg>
+          <span data-i18n="addToCal">कॅलेंडरमध्ये जोडा (.ics)</span>
+        </button>
+      </article>
+
+      <!-- EVENT 2: HALDI (Warm Marigold Saffron & Ivory) -->
+      <article class="relative rounded-3xl overflow-hidden bg-gradient-to-br from-[#FFF9EB] via-[#FDF0CE] to-[#F9DF9E] text-[#4A2508] p-6 border border-[#E89B1C]/70 shadow-lg reveal">
+        <!-- Marigold Garland SVG Accent -->
+        <svg class="absolute top-0 inset-x-0 w-full h-10 text-[#E89B1C] pointer-events-none" viewBox="0 0 400 40" fill="none" preserveAspectRatio="none">
+          <path d="M0 4 Q50 32 100 4 Q150 32 200 4 Q250 32 300 4 Q350 32 400 4" stroke="#E89B1C" stroke-width="2" />
+          <circle cx="50" cy="18" r="4.5" fill="#E89B1C" /><circle cx="150" cy="18" r="4.5" fill="#D97706" />
+          <circle cx="250" cy="18" r="4.5" fill="#E89B1C" /><circle cx="350" cy="18" r="4.5" fill="#D97706" />
+        </svg>
+        <div class="pt-4">
+          <span class="inline-block px-3 py-0.5 rounded-full bg-[#E89B1C]/20 text-[#9A5B04] font-ui text-[10px] font-semibold tracking-widest uppercase">02 • HALDI</span>
+          <h3 class="font-yatra text-2xl text-[#8A4B02] mt-2" data-i18n="ev2Title">हळदी समारंभ</h3>
+          <p class="font-marathi text-base text-[#4A2508] mt-2" data-i18n="ev2Date">बुधवार, २३ डिसेंबर २०२६</p>
+          <p class="font-marathi text-sm text-[#9A5B04] mt-0.5" data-i18n="ev2Time">सकाळी ८.०० वाजता</p>
+          <button onclick="downloadICS('haldi')" class="mt-4 inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#E89B1C] hover:bg-[#D48810] text-white font-ui text-[11px] font-semibold shadow-sm transition">
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5" /></svg>
+            <span data-i18n="addToCal">कॅलेंडरमध्ये जोडा (.ics)</span>
+          </button>
+        </div>
+      </article>
+
+      <!-- EVENT 3: MANGAL PARINAY (Imperial Crimson Burgundy & Antique Gold) -->
+      <article class="relative rounded-3xl overflow-hidden velvet-burgundy text-[#FCF7EE] p-6 border-2 border-[#D4AF37] shadow-2xl reveal">
+        <!-- Subtle Rotating Dharma Chakra Watermark -->
+        <svg class="absolute -right-8 -bottom-8 w-36 h-36 text-[#D4AF37]/15 spin-dharma pointer-events-none" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="50" cy="50" r="42" /><circle cx="50" cy="50" r="10" />
+          <line x1="50" y1="8" x2="50" y2="92" /><line x1="8" y1="50" x2="92" y2="50" />
+          <line x1="20" y1="20" x2="80" y2="80" /><line x1="80" y1="20" x2="20" y2="80" />
+        </svg>
+        <span class="inline-block px-3 py-0.5 rounded-full bg-[#D4AF37] text-[#24050E] font-ui text-[10px] font-bold tracking-widest uppercase">03 • MAIN CEREMONY</span>
+        <h3 class="font-yatra text-3xl text-[#F5D77F] mt-2" data-i18n="ev3Title">मंगल परिणय</h3>
+        <p class="font-marathi text-base text-[#FCF7EE] mt-2" data-i18n="ev3Date">बुधवार, २३ डिसेंबर २०२६</p>
+        <p class="font-marathi text-sm text-[#F5D77F] mt-0.5" data-i18n="ev3Time">सायंकाळी ७.०० वाजता</p>
+        <p class="font-marathi text-xs text-[#FCF7EE]/85 mt-2 leading-relaxed" data-i18n="ev3Venue">समर्थ लॉन, के.सी. पार्क, कानळदा रोड, जळगाव</p>
+        <button onclick="downloadICS('wedding')" class="mt-4 inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-gradient-to-r from-[#D4AF37] to-[#F5D77F] text-[#24050E] font-ui text-[11px] font-bold shadow-md transition">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5" /></svg>
+          <span data-i18n="addToCal">कॅलेंडरमध्ये जोडा (.ics)</span>
+        </button>
+      </article>
+
+      <!-- EVENT 4: RECEPTION (Royal Emerald & Warm Ivory) -->
+      <article class="relative rounded-3xl overflow-hidden bg-gradient-to-br from-[#0F5132] to-[#0A3622] text-[#FCF7EE] p-6 border border-[#D4AF37]/60 shadow-xl reveal">
+        <span class="inline-block px-3 py-0.5 rounded-full bg-[#D4AF37]/20 text-[#F5D77F] font-ui text-[10px] font-semibold tracking-widest uppercase">04 • RECEPTION</span>
+        <h3 class="font-yatra text-2xl text-[#F5D77F] mt-2" data-i18n="ev4Title">स्वागत समारंभ व स्वरुची भोज</h3>
+        <p class="font-marathi text-base text-[#FCF7EE] mt-2" data-i18n="ev4Date">शुक्रवार, २५ डिसेंबर २०२६</p>
+        <p class="font-marathi text-sm text-[#F5D77F]/90 mt-0.5" data-i18n="ev4Time">सायंकाळी ७ ते आगमनापर्यंत</p>
+        <p class="font-marathi text-xs text-[#FCF7EE]/85 mt-2 leading-relaxed" data-i18n="ev4Venue">हॉटेल हिरा पॅलेस, दारव्हा रोड, यवतमाळ</p>
+        <button onclick="downloadICS('reception')" class="mt-4 inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-white/10 hover:bg-white/20 border border-[#D4AF37]/55 text-[#F5D77F] font-ui text-[11px] font-medium transition">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5" /></svg>
+          <span data-i18n="addToCal">कॅलेंडरमध्ये जोडा (.ics)</span>
+        </button>
+      </article>
+    </section>
+
+    <!-- ==========================================================
+         7. DUAL VENUE CARDS (Google Maps Navigation)
+         ========================================================== -->
+    <section class="velvet-burgundy px-5 py-12 text-center text-[#FCF7EE] space-y-5 reveal">
+      <p class="font-ui text-[11px] font-semibold tracking-[0.22em] text-[#F5D77F] uppercase" data-i18n="venuesEyebrow">विवाह व स्वागत स्थळ</p>
+      <h2 class="font-yatra text-3xl text-[#FCF7EE]" data-i18n="venuesHeading">कार्यक्रम स्थळ</h2>
+
+      <!-- Wedding Venue -->
+      <div class="rounded-2xl bg-white/5 border border-[#D4AF37]/45 p-5 text-center">
+        <span class="inline-block px-3 py-0.5 rounded-full bg-[#D4AF37]/20 text-[#F5D77F] font-ui text-[10px] font-semibold tracking-widest uppercase" data-i18n="venue1Tag">परिणय स्थळ • जळगाव</span>
+        <h3 class="font-yatra text-xl text-[#FCF7EE] mt-2" data-i18n="venue1Name">समर्थ लॉन</h3>
+        <p class="font-marathi text-sm text-[#FCF7EE]/85 mt-1" data-i18n="venue1Addr">के.सी. पार्क, कानळदा रोड, जळगाव</p>
+        <a href="https://www.google.com/maps/search/?api=1&query=Samarth+Lawn+KC+Park+Kanalda+Road+Jalgaon" target="_blank" rel="noopener noreferrer"
+          class="mt-4 inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-gradient-to-r from-[#D4AF37] to-[#F5D77F] text-[#24050E] font-ui text-xs font-bold shadow-md hover:brightness-105 transition">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" /></svg>
+          <span data-i18n="openMaps">Google Maps उघडा</span>
+        </a>
+      </div>
+
+      <!-- Reception Venue -->
+      <div class="rounded-2xl bg-[#0F5132]/35 border border-[#D4AF37]/45 p-5 text-center">
+        <span class="inline-block px-3 py-0.5 rounded-full bg-[#D4AF37]/20 text-[#F5D77F] font-ui text-[10px] font-semibold tracking-widest uppercase" data-i18n="venue2Tag">स्वागत समारंभ स्थळ • यवतमाळ</span>
+        <h3 class="font-yatra text-xl text-[#FCF7EE] mt-2" data-i18n="venue2Name">हॉटेल हिरा पॅलेस</h3>
+        <p class="font-marathi text-sm text-[#FCF7EE]/85 mt-1" data-i18n="venue2Addr">दारव्हा रोड, यवतमाळ</p>
+        <a href="https://www.google.com/maps/search/?api=1&query=Hotel+Hira+Palace+Darwha+Road+Yavatmal" target="_blank" rel="noopener noreferrer"
+          class="mt-4 inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-gradient-to-r from-[#D4AF37] to-[#F5D77F] text-[#24050E] font-ui text-xs font-bold shadow-md hover:brightness-105 transition">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" /></svg>
+          <span data-i18n="openMaps">Google Maps उघडा</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         8. COUPLE MOMENTS EDITORIAL GALLERY (Tap for Lightbox)
+         ========================================================== -->
+    <section class="silk-parchment px-5 py-12 text-center reveal">
+      <p class="font-ui text-[11px] font-semibold tracking-[0.22em] text-[#AA8020] uppercase" data-i18n="galleryEyebrow">सुवर्ण क्षण • COUPLE MOMENTS</p>
+      <h2 class="font-yatra text-2xl text-[#3B0A18] mt-1 mb-5" data-i18n="galleryHeading">आठवणींचा अल्बम</h2>
+      <div class="grid grid-cols-3 gap-2.5">
+        <div class="aspect-[3/4] rounded-2xl overflow-hidden border border-[#D4AF37]/60 bg-[#2A0711] shadow-md cursor-pointer" onclick="openLightboxByKey('hero')">
+          <img id="gal-hero" src="./IMG-20261202-WA0078.jpg" alt="Couple Moment 1" class="portrait-img grade-natural hover:scale-105" />
+        </div>
+        <div class="aspect-[3/4] rounded-2xl overflow-hidden border border-[#D4AF37]/60 bg-[#2A0711] shadow-md cursor-pointer" onclick="openLightboxByKey('bride')">
+          <img id="gal-bride" src="./IMG-20261202-WA0074.jpg" alt="Bride Moment" class="portrait-img grade-natural hover:scale-105" />
+        </div>
+        <div class="aspect-[3/4] rounded-2xl overflow-hidden border border-[#D4AF37]/60 bg-[#2A0711] shadow-md cursor-pointer" onclick="openLightboxByKey('save')">
+          <img id="gal-save" src="./IMG-20261202-WA0079.jpg" alt="Couple Moment 2" class="portrait-img grade-natural hover:scale-105" />
+        </div>
+      </div>
+      <p class="font-ui text-[11px] text-[#7A525B] mt-3" data-i18n="galleryHint">पूर्ण स्क्रीनवर पाहण्यासाठी फोटोवर टॅप करा</p>
+    </section>
+
+    <!-- ==========================================================
+         9. INTERACTIVE LOTUS BLESSINGS & CLOSING ABHAYA MUDRA
+         ========================================================== -->
+    <section class="velvet-burgundy px-6 py-14 text-center text-[#FCF7EE] relative overflow-hidden reveal">
+      <!-- Interactive Lotus Blessings -->
+      <div class="rounded-3xl bg-white/5 border border-[#D4AF37]/45 p-5 mb-10">
+        <p class="font-ui text-[10px] font-semibold tracking-[0.22em] text-[#F5D77F] uppercase" data-i18n="blessingEyebrow">शुभेच्छा अर्पण करा</p>
+        <p class="font-marathi text-sm text-[#FCF7EE]/90 mt-1.5" data-i18n="blessingSub">कौस्तुभ व तेजल यांना आपले आशीर्वाद पाठवा</p>
+        <button onclick="showerLotusBlessings()"
+          class="mt-4 w-full py-3 px-5 rounded-full bg-gradient-to-r from-[#D4AF37] via-[#F5D77F] to-[#D4AF37] text-[#24050E] font-ui font-bold text-xs tracking-wide shadow-lg hover:brightness-105 active:scale-95 transition flex items-center justify-center gap-2">
+          <span>🪷</span>
+          <span data-i18n="blessingBtn">आशीर्वाद फुले अर्पण करा</span>
+        </button>
+        <p class="font-ui text-[11px] text-[#F5D77F]/90 mt-2.5">
+          <span id="blessing-count" class="font-bold text-sm">108</span> <span data-i18n="blessingCountLabel">शुभेच्छा प्राप्त</span>
+        </p>
+        <a id="whatsapp-share-btn" href="https://wa.me/?text=%E0%A5%A5%20%E0%A4%A8%E0%A4%AE%E0%A5%8B%20%E0%A4%AC%E0%A5%81%E0%A4%A7%E0%A5%8D%E0%A4%A6%E0%A4%BE%E0%A4%AF%20%E0%A5%A5%20%E0%A4%95%E0%A5%8C%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%81%E0%A4%AD%20%E0%A4%B5%20%E0%A4%A4%E0%A5%87%E0%A4%9C%E0%A4%B2%20%E0%A4%AF%E0%A4%BE%E0%A4%82%E0%A4%A8%E0%A4%BE%20%E0%A4%AE%E0%A4%82%E0%A4%97%E0%A4%B2%20%E0%A4%AA%E0%A4%B0%E0%A4%BF%E0%A4%A3%E0%A4%AF%E0%A4%BE%E0%A4%9A%E0%A5%8D%E0%A4%AF%E0%A4%BE%20%E0%A4%B9%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A6%E0%A4%BF%E0%A4%95%20%E0%A4%B6%E0%A5%81%E0%A4%AD%E0%A5%87%E0%A4%9A%E0%A5%8D%E0%A4%9B%E0%A4%BE!" target="_blank" rel="noopener noreferrer"
+          class="mt-3 inline-flex items-center gap-1.5 text-[11px] font-ui text-[#FCF7EE]/85 hover:text-[#F5D77F] underline underline-offset-4">
+          <span data-i18n="waShareBtn">WhatsApp वर शुभेच्छा पाठवा</span>
+        </a>
+      </div>
+
+      <!-- Glowing Gold Abhaya Mudra Emblem -->
+      <div class="relative w-20 h-20 mx-auto mb-5 flex items-center justify-center">
+        <div class="absolute inset-0 rounded-full bg-[#D4AF37]/25 blur-md halo-pulse"></div>
+        <svg class="relative w-16 h-16 text-[#F5D77F]" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="32" cy="32" r="28" stroke="#D4AF37" stroke-opacity="0.5" stroke-dasharray="2 3" />
+          <!-- Abhaya Mudra Open Palm -->
+          <path d="M24 44 V26 C24 24 27 24 27 26 V32 M27 24 V17 C27 15 30 15 30 17 V31 M30 21 V15 C30 13 33.5 13 33.5 15 V31 M33.5 23 V18 C33.5 16 36.5 16 36.5 18 V33 C36.5 33 39 29 41 30.5 C43 32 40 38 38 42 C36 46 34 48 30 48 C26 48 24 46 24 44 Z" />
+          <!-- Subtle Dharma Wheel on Palm -->
+          <circle cx="31" cy="37" r="3" stroke="#D4AF37" stroke-width="1.2" />
+        </svg>
+      </div>
+
+      <!-- Closing Sacred Verse -->
+      <p class="font-marathi text-[#FCF7EE] text-[17px] leading-8 whitespace-pre-line max-w-[330px] mx-auto" data-i18n="closingVerse">
+        आग्रहाचे निमंत्रण करतो
+        बघण्या मंगल परिणयाचा थाट,
+        कौस्तुभ आणि तेजल वर असुद्या आशीर्वादाचा हात
+      </p>
+
+      <div class="w-16 h-[1px] bg-gradient-to-r from-transparent via-[#D4AF37] to-transparent mx-auto my-6"></div>
+
+      <p class="font-marathi text-[#F5D77F] text-xs tracking-[0.2em] uppercase" data-i18n="hostsLabel">निमंत्रक</p>
+      <h3 class="font-yatra text-2xl text-[#FCF7EE] mt-1" data-i18n="hostsName">समस्त लोखंडे परिवार</h3>
+
+      <button onclick="closeRoyalDoors()" class="mt-8 text-[11px] font-ui tracking-[0.2em] text-[#F5D77F]/75 hover:text-[#F5D77F] uppercase transition" data-i18n="replayDoors">
+        पुन्हा मुख्य द्वार पहा
+      </button>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       EMBEDDED STUDIO CONFIGURATION STATE
+       ============================================================ -->
+  <script id="studio-config-script">
+    window.STUDIO_CONFIG = window.STUDIO_CONFIG || {
+      photos: {
+        hero: "./IMG-20261202-WA0078.jpg",
+        bride: "./IMG-20261202-WA0074.jpg",
+        save: "./IMG-20261202-WA0079.jpg"
+      },
+      grade: "grade-natural",
+      pos: { hero: 15, bride: 15, save: 15 }
+    };
+  </script>
+
+  <!-- ============================================================
+       INTERACTIVE LOGIC (i18n, Doors, Petals, Scratch, Calendar, Audio, Export)
+       ============================================================ -->
+  <script>
+    let currentLang = "mr";
+    let isScratched = false;
+    let blessingCount = 108;
+    let selectedCalDay = 23;
+
+    /* 1. BILINGUAL DICTIONARY (MARATHI & ENGLISH) */
+    const I18N = {
+      mr: {
+        namo: "॥ नमो बुध्दाय ॥",
+        triratna: "प्रज्ञा! शील!! करुणा!!!",
+        bhavatu: "॥ भवतु सब्ब मंगलम् ॥",
+        mangalParinay: "मंगल परिणय",
+        cordialInvite: "सस्नेह निमंत्रण • मंगल परिणय",
+        familiesShort: "लोखंडे 🤝 तायडे",
+        tapToOpen: "उघडण्यासाठी टॅप करा • TAP TO OPEN",
+        coupleHeroNames: "कौस्तुभ & तेजल",
+        heroDateBadge: "२३ डिसेंबर २०२६ • जळगाव",
+        groomTag: "वर",
+        groomName: "उपासक आयु. कौस्तुभ",
+        groomParents: "आयु. विशाखा रविंद्र लोखंडे (रा. यवतमाळ) यांचे चिरंजीव",
+        groomGrandparents: "का. जिजाबाई व का. जयराम लोखंडे यांचा नातू",
+        brideTag: "वधू",
+        brideName: "उपासिका आयु. तेजल",
+        brideParents: "आयु. प्रा. डॉ. सुषमा विश्वरत्न तायडे (रा. जळगाव) यांची सुकन्या",
+        brideGrandparents: "आयु. चंद्रभागा व का. वसंतराव तायडे यांची नात",
+        scratchEyebrow: "शुभमुहूर्त • SAVE THE DATE",
+        scratchHeading: "तारीख पाहण्यासाठी स्क्रॅच करा",
+        scratchSub: "मंगल परिणय दिवस",
+        scratchDateBig: "२३ • १२ • २०२६",
+        scratchDayFull: "बुधवार, २३ डिसेंबर २०२६",
+        revealDateBtn: "तारीख उघडा / Reveal Date",
+        resetScratchBtn: "पुन्हा स्क्रॅच करा",
+        calEyebrow: "डिसेंबर २०२६ • DECEMBER 2026",
+        calHeading: "सोहळ्याच्या तारखा",
+        tapDatesHint: "२२, २३, २५ वर टॅप करा",
+        countdownTitle: "मंगल परिणयासाठी उर्वरित वेळ",
+        cdDays: "दिवस", cdHours: "तास", cdMins: "मिनिटे", cdSecs: "सेकंद",
+        eventsEyebrow: "विवाह सोहळा कार्यक्रम",
+        eventsHeading: "मंगल कार्यक्रम",
+        ev1Title: "संगीत समारंभ", ev1Date: "मंगळवार, २२ डिसेंबर २०२६", ev1Time: "सायंकाळी ६.०० वाजता",
+        ev2Title: "हळदी समारंभ", ev2Date: "बुधवार, २३ डिसेंबर २०२६", ev2Time: "सकाळी ८.०० वाजता",
+        ev3Title: "मंगल परिणय", ev3Date: "बुधवार, २३ डिसेंबर २०२६", ev3Time: "सायंकाळी ७.०० वाजता",
+        ev3Venue: "समर्थ लॉन, के.सी. पार्क, कानळदा रोड, जळगाव",
+        ev4Title: "स्वागत समारंभ व स्वरुची भोज", ev4Date: "शुक्रवार, २५ डिसेंबर २०२६", ev4Time: "सायंकाळी ७ ते आगमनापर्यंत",
+        ev4Venue: "हॉटेल हिरा पॅलेस, दारव्हा रोड, यवतमाळ",
+        addToCal: "कॅलेंडरमध्ये जोडा (.ics)",
+        venuesEyebrow: "विवाह व स्वागत स्थळ",
+        venuesHeading: "कार्यक्रम स्थळ",
+        venue1Tag: "परिणय स्थळ • जळगाव", venue1Name: "समर्थ लॉन", venue1Addr: "के.सी. पार्क, कानळदा रोड, जळगाव",
+        venue2Tag: "स्वागत समारंभ स्थळ • यवतमाळ", venue2Name: "हॉटेल हिरा पॅलेस", venue2Addr: "दारव्हा रोड, यवतमाळ",
+        openMaps: "Google Maps उघडा",
+        galleryEyebrow: "सुवर्ण क्षण • COUPLE MOMENTS",
+        galleryHeading: "आठवणींचा अल्बम",
+        galleryHint: "पूर्ण स्क्रीनवर पाहण्यासाठी फोटोवर टॅप करा",
+        blessingEyebrow: "शुभेच्छा अर्पण करा",
+        blessingSub: "कौस्तुभ व तेजल यांना आपले आशीर्वाद पाठवा",
+        blessingBtn: "आशीर्वाद फुले अर्पण करा",
+        blessingCountLabel: "शुभेच्छा प्राप्त",
+        waShareBtn: "WhatsApp वर शुभेच्छा पाठवा",
+        closingVerse: "आग्रहाचे निमंत्रण करतो\nबघण्या मंगल परिणयाचा थाट,\nकौस्तुभ आणि तेजल वर असुद्या आशीर्वादाचा हात",
+        hostsLabel: "निमंत्रक",
+        hostsName: "समस्त लोखंडे परिवार",
+        replayDoors: "पुन्हा मुख्य द्वार पहा"
+      },
+      en: {
+        namo: "|| Namo Buddhaya ||",
+        triratna: "Pradnya • Sheel • Karuna",
+        bhavatu: "|| Bhavatu Sabba Mangalam ||",
+        mangalParinay: "Mangal Parinay",
+        cordialInvite: "Cordial Invitation • Mangal Parinay",
+        familiesShort: "Lokhande & Tayade",
+        tapToOpen: "TAP TO OPEN INVITATION",
+        coupleHeroNames: "Kaustubh & Tejal",
+        heroDateBadge: "23 DECEMBER 2026 • JALGAON",
+        groomTag: "GROOM",
+        groomName: "Upasak Ayushman Kaustubh",
+        groomParents: "Son of Ayushmati Vishakha & Ayushman Ravindra Lokhande (Yavatmal)",
+        groomGrandparents: "Grandson of Late Jijabai & Late Jayram Lokhande",
+        brideTag: "BRIDE",
+        brideName: "Upasika Ayushmati Tejal",
+        brideParents: "Daughter of Ayushmati Prof. Dr. Sushma & Ayushman Vishwaratna Tayade (Jalgaon)",
+        brideGrandparents: "Granddaughter of Ayushmati Chandrabhaga & Late Vasantrao Tayade",
+        scratchEyebrow: "SAVE THE DATE",
+        scratchHeading: "Scratch To Reveal Our Date",
+        scratchSub: "MANGAL PARINAY DAY",
+        scratchDateBig: "23 • 12 • 2026",
+        scratchDayFull: "Wednesday, 23 December 2026",
+        revealDateBtn: "Reveal Date",
+        resetScratchBtn: "Reset Scratch Card",
+        calEyebrow: "DECEMBER 2026",
+        calHeading: "Celebration Dates",
+        tapDatesHint: "Tap 22, 23, or 25",
+        countdownTitle: "COUNTING DOWN TO MANGAL PARINAY",
+        cdDays: "DAYS", cdHours: "HOURS", cdMins: "MINS", cdSecs: "SECS",
+        eventsEyebrow: "WEDDING ITINERARY",
+        eventsHeading: "Sacred Celebrations",
+        ev1Title: "Sangeet Ceremony", ev1Date: "Tuesday, 22 December 2026", ev1Time: "6:00 PM onwards",
+        ev2Title: "Haldi Ceremony", ev2Date: "Wednesday, 23 December 2026", ev2Time: "8:00 AM onwards",
+        ev3Title: "Mangal Parinay (Wedding)", ev3Date: "Wednesday, 23 December 2026", ev3Time: "7:00 PM onwards",
+        ev3Venue: "Samarth Lawn, K.C. Park, Kanalda Road, Jalgaon",
+        ev4Title: "Reception & Grand Dinner", ev4Date: "Friday, 25 December 2026", ev4Time: "7:00 PM onwards",
+        ev4Venue: "Hotel Hira Palace, Darwha Road, Yavatmal",
+        addToCal: "Add to Calendar (.ics)",
+        venuesEyebrow: "DESTINATIONS",
+        venuesHeading: "Wedding & Reception Venues",
+        venue1Tag: "WEDDING VENUE • JALGAON", venue1Name: "Samarth Lawn", venue1Addr: "K.C. Park, Kanalda Road, Jalgaon",
+        venue2Tag: "RECEPTION VENUE • YAVATMAL", venue2Name: "Hotel Hira Palace", venue2Addr: "Darwha Road, Yavatmal",
+        openMaps: "Open Google Maps",
+        galleryEyebrow: "COUPLE MOMENTS",
+        galleryHeading: "Editorial Portrait Gallery",
+        galleryHint: "Tap any portrait for full-screen view",
+        blessingEyebrow: "SEND BLESSINGS",
+        blessingSub: "Shower your warm wishes on Kaustubh & Tejal",
+        blessingBtn: "Shower Lotus Blessings",
+        blessingCountLabel: "Blessings Received",
+        waShareBtn: "Send Wishes on WhatsApp",
+        closingVerse: "With heartfelt warmth we invite you all,\nTo witness our sacred union's grace,\nShower your blessings on Kaustubh & Tejal,\nAs they begin life's joyful embrace.",
+        hostsLabel: "INVITED BY",
+        hostsName: "Samast Lokhande Parivar",
+        replayDoors: "Replay Royal Doors"
+      }
+    };
+
+    const CAL_EVENTS = {
+      22: {
+        mr: { badge: "२२ डिसेंबर २०२६ • मंगळवार", title: "संगीत समारंभ", desc: "सायंकाळी ६:०० वाजता — आनंद व संगीताची संध्याकाळ" },
+        en: { badge: "22 DEC 2026 • TUESDAY", title: "Sangeet Ceremony", desc: "6:00 PM onwards — An evening of music & joy" }
+      },
+      23: {
+        mr: { badge: "२३ डिसेंबर २०२६ • बुधवार", title: "हळदी व मंगल परिणय", desc: "सकाळी ८:०० (हळदी) • सायंकाळी ७:०० (मंगल परिणय) — समर्थ लॉन, जळगाव" },
+        en: { badge: "23 DEC 2026 • WEDNESDAY", title: "Haldi & Mangal Parinay", desc: "8:00 AM (Haldi) • 7:00 PM (Wedding) — Samarth Lawn, Jalgaon" }
+      },
+      25: {
+        mr: { badge: "२५ डिसेंबर २०२६ • शुक्रवार", title: "स्वागत समारंभ व स्वरुची भोज", desc: "सायंकाळी ७ ते आगमनापर्यंत — हॉटेल हिरा पॅलेस, यवतमाळ" },
+        en: { badge: "25 DEC 2026 • FRIDAY", title: "Reception & Grand Dinner", desc: "7:00 PM onwards — Hotel Hira Palace, Yavatmal" }
+      }
+    };
+
+    function applyLanguage() {
+      const dict = I18N[currentLang];
+      document.documentElement.lang = currentLang;
+      document.querySelectorAll("[data-i18n]").forEach(el => {
+        const key = el.getAttribute("data-i18n");
+        if (dict[key]) el.textContent = dict[key];
+      });
+      document.getElementById("lang-toggle-btn").textContent = currentLang === "mr" ? "English" : "मराठी";
+      updateCalendarPreview(selectedCalDay);
+    }
+
+    function toggleLanguage() {
+      currentLang = currentLang === "mr" ? "en" : "mr";
+      applyLanguage();
+      showToast(currentLang === "mr" ? "भाषा: मराठी" : "Language: English");
+    }
+
+    /* 2. ROYAL DOORS & SYNTHESIZED AMBIENT MEDITATIVE CHIME */
+    let audioCtx = null;
+    let isAudioOn = false;
+    let audioTimer = null;
+
+    function openRoyalDoors() {
+      document.getElementById("royal-doors-overlay").classList.add("doors-parted");
+      burstPetals(24);
+      if (!isAudioOn) toggleAudio(true);
+    }
+
+    function closeRoyalDoors() {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      setTimeout(() => {
+        document.getElementById("royal-doors-overlay").classList.remove("doors-parted");
+      }, 260);
+    }
+
+    function toggleAudio(forceOn = false) {
+      const offIcon = document.getElementById("audio-off-icon");
+      const onIcon = document.getElementById("audio-on-icon");
+      const nextState = forceOn ? true : !isAudioOn;
+
+      if (nextState) {
+        try {
+          const AC = window.AudioContext || window.webkitAudioContext;
+          if (!audioCtx) audioCtx = new AC();
+          if (audioCtx.state === "suspended") audioCtx.resume();
+          isAudioOn = true;
+          offIcon.classList.add("hidden");
+          onIcon.classList.remove("hidden");
+          playMeditativeChime();
+        } catch (e) {}
+      } else {
+        isAudioOn = false;
+        offIcon.classList.remove("hidden");
+        onIcon.classList.add("hidden");
+        if (audioTimer) clearTimeout(audioTimer);
+      }
+    }
+
+    function playMeditativeChime() {
+      if (!isAudioOn || !audioCtx) return;
+      // Serene Buddhist Pentatonic Scale (C, D, E, G, A, C5)
+      const scale = [261.63, 293.66, 329.63, 392.00, 440.00, 523.25];
+      const freq = scale[Math.floor(Math.random() * scale.length)];
+      const now = audioCtx.currentTime;
+
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+      osc.type = "sine";
+      osc.frequency.setValueAtTime(freq, now);
+
+      gain.gain.setValueAtTime(0.0001, now);
+      gain.gain.exponentialRampToValueAtTime(0.045, now + 0.2);
+      gain.gain.exponentialRampToValueAtTime(0.0001, now + 2.8);
+
+      osc.connect(gain);
+      gain.connect(audioCtx.destination);
+      osc.start(now);
+      osc.stop(now + 2.9);
+
+      audioTimer = setTimeout(playMeditativeChime, 1450 + Math.random() * 800);
+    }
+
+    /* 3. FLOATING GOLD & ROSE LOTUS PETALS CANVAS */
+    const petals = [];
+    let pCanvas, pCtx;
+
+    function initPetalsCanvas() {
+      pCanvas = document.getElementById("petals-canvas");
+      pCtx = pCanvas.getContext("2d");
+      resizePetalsCanvas();
+      window.addEventListener("resize", resizePetalsCanvas);
+      for (let i = 0; i < 16; i++) petals.push(makePetal(true));
+      requestAnimationFrame(animatePetals);
+    }
+
+    function resizePetalsCanvas() {
+      pCanvas.width = pCanvas.offsetWidth;
+      pCanvas.height = window.innerHeight;
+    }
+
+    function makePetal(randomY = false) {
+      const palette = ["rgba(212,175,55,0.65)", "rgba(245,215,127,0.6)", "rgba(185,48,74,0.55)", "rgba(232,155,28,0.5)"];
+      return {
+        x: Math.random() * (pCanvas ? pCanvas.width : 400),
+        y: randomY ? Math.random() * window.innerHeight : -15,
+        r: Math.random() * 5 + 3.5,
+        vx: (Math.random() - 0.5) * 0.7,
+        vy: Math.random() * 1.1 + 0.65,
+        rot: Math.random() * Math.PI * 2,
+        vrot: (Math.random() - 0.5) * 0.04,
+        color: palette[Math.floor(Math.random() * palette.length)]
+      };
+    }
+
+    function burstPetals(count) {
+      for (let i = 0; i < count; i++) {
+        const p = makePetal(false);
+        p.y = Math.random() * 120;
+        p.vy += 0.9;
+        petals.push(p);
+      }
+      if (petals.length > 55) petals.splice(0, petals.length - 55);
+    }
+
+    function animatePetals() {
+      pCtx.clearRect(0, 0, pCanvas.width, pCanvas.height);
+      for (let i = 0; i < petals.length; i++) {
+        const p = petals[i];
+        p.x += p.vx + Math.sin(p.y * 0.015) * 0.35;
+        p.y += p.vy;
+        p.rot += p.vrot;
+        if (p.y > pCanvas.height + 20) {
+          petals[i] = makePetal(false);
+          continue;
+        }
+        pCtx.save();
+        pCtx.translate(p.x, p.y);
+        pCtx.rotate(p.rot);
+        pCtx.fillStyle = p.color;
+        pCtx.beginPath();
+        pCtx.ellipse(0, 0, p.r, p.r * 1.5, 0, 0, Math.PI * 2);
+        pCtx.fill();
+        pCtx.restore();
+      }
+      requestAnimationFrame(animatePetals);
+    }
+
+    /* 4. METALLIC GOLD-FOIL SCRATCH CARD */
+    let sCtx = null;
+    let isScratching = false;
+
+    function initScratchCard() {
+      const canvas = document.getElementById("scratch-canvas");
+      const box = document.getElementById("scratch-box");
+      const dpr = window.devicePixelRatio || 1;
+      const w = box.clientWidth;
+      const h = box.clientHeight;
+      canvas.width = w * dpr;
+      canvas.height = h * dpr;
+      sCtx = canvas.getContext("2d");
+      sCtx.scale(dpr, dpr);
+
+      const grad = sCtx.createLinearGradient(0, 0, w, h);
+      grad.addColorStop(0, "#E8CA7A");
+      grad.addColorStop(0.35, "#D4AF37");
+      grad.addColorStop(0.68, "#F7E2A4");
+      grad.addColorStop(1, "#AA8020");
+      sCtx.fillStyle = grad;
+      sCtx.fillRect(0, 0, w, h);
+
+      // Brushed Sparkle Texture
+      for (let i = 0; i < 60; i++) {
+        sCtx.fillStyle = `rgba(255, 252, 235, ${Math.random() * 0.45})`;
+        sCtx.beginPath();
+        sCtx.arc(Math.random() * w, Math.random() * h, Math.random() * 1.6 + 0.5, 0, Math.PI * 2);
+        sCtx.fill();
+      }
+      sCtx.strokeStyle = "rgba(255, 250, 230, 0.6)";
+      sCtx.lineWidth = 1.2;
+      sCtx.strokeRect(10, 10, w - 20, h - 20);
+
+      sCtx.fillStyle = "#3B0A18";
+      sCtx.font = "600 15px 'Noto Serif Devanagari', sans-serif";
+      sCtx.textAlign = "center";
+      sCtx.fillText("तारीख पाहण्यासाठी स्क्रॅच करा", w / 2, h / 2 - 4);
+      sCtx.font = "600 11px 'Plus Jakarta Sans', sans-serif";
+      sCtx.fillText("SCRATCH TO REVEAL", w / 2, h / 2 + 18);
+
+      canvas.classList.remove("scratched");
+      isScratched = false;
+    }
+
+    function bindScratchEvents() {
+      const canvas = document.getElementById("scratch-canvas");
+      function getXY(e) {
+        const r = canvas.getBoundingClientRect();
+        const cx = e.touches ? e.touches[0].clientX : e.clientX;
+        const cy = e.touches ? e.touches[0].clientY : e.clientY;
+        return { x: cx - r.left, y: cy - r.top };
+      }
+      function scratch(e) {
+        if (!isScratching || isScratched) return;
+        const { x, y } = getXY(e);
+        sCtx.globalCompositeOperation = "destination-out";
+        sCtx.beginPath();
+        sCtx.arc(x, y, 24, 0, Math.PI * 2);
+        sCtx.fill();
+        checkScratchPercent();
+      }
+      canvas.addEventListener("pointerdown", e => { isScratching = true; scratch(e); });
+      window.addEventListener("pointerup", () => { isScratching = false; });
+      canvas.addEventListener("pointermove", scratch);
+    }
+
+    function checkScratchPercent() {
+      const canvas = document.getElementById("scratch-canvas");
+      const pixels = sCtx.getImageData(0, 0, canvas.width, canvas.height).data;
+      let cleared = 0;
+      const step = 32;
+      for (let i = 3; i < pixels.length; i += 4 * step) {
+        if (pixels[i] === 0) cleared++;
+      }
+      if (cleared / (pixels.length / (4 * step)) >= 0.4) {
+        revealScratch();
+      }
+    }
+
+    function revealScratch() {
+      if (isScratched) return;
+      isScratched = true;
+      document.getElementById("scratch-canvas").classList.add("scratched");
+      document.getElementById("scratch-btn").textContent = I18N[currentLang].resetScratchBtn;
+      burstPetals(18);
+    }
+
+    function toggleScratch() {
+      if (isScratched) {
+        initScratchCard();
+        document.getElementById("scratch-btn").textContent = I18N[currentLang].revealDateBtn;
+      } else {
+        revealScratch();
+      }
+    }
+
+    /* 5. INTERACTIVE DECEMBER 2026 CALENDAR & LIVE COUNTDOWN */
+    function renderDec2026Calendar() {
+      const grid = document.getElementById("dec-calendar-grid");
+      grid.innerHTML = "";
+      // Dec 1, 2026 is Tuesday -> 2 blank cells (Sun, Mon)
+      for (let i = 0; i < 2; i++) grid.appendChild(document.createElement("span"));
+
+      for (let d = 1; d <= 31; d++) {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.textContent = d;
+        btn.className = "cal-day-btn";
+
+        if (d === 22) {
+          btn.className += " bg-[#101733] text-[#F5D77F] font-bold cursor-pointer";
+          btn.onclick = () => selectCalendarDay(22);
+        } else if (d === 23) {
+          btn.className += " bg-[#580F24] text-[#F5D77F] font-bold ring-2 ring-[#D4AF37] cursor-pointer";
+          btn.onclick = () => selectCalendarDay(23);
+        } else if (d === 25) {
+          btn.className += " bg-[#0F5132] text-[#F5D77F] font-bold cursor-pointer";
+          btn.onclick = () => selectCalendarDay(25);
+        } else {
+          btn.disabled = true;
+        }
+        btn.id = `cal-day-${d}`;
+        grid.appendChild(btn);
+      }
+      selectCalendarDay(23);
+    }
+
+    function selectCalendarDay(day) {
+      selectedCalDay = day;
+      [22, 23, 25].forEach(d => {
+        const el = document.getElementById(`cal-day-${d}`);
+        if (el) el.classList.toggle("cal-day-active", d === day);
+      });
+      updateCalendarPreview(day);
+    }
+
+    function updateCalendarPreview(day) {
+      const info = CAL_EVENTS[day][currentLang];
+      document.getElementById("cal-ev-badge").textContent = info.badge;
+      document.getElementById("cal-ev-title").textContent = info.title;
+      document.getElementById("cal-ev-desc").textContent = info.desc;
+    }
+
+    function startCountdown() {
+      // Dec 23, 2026 7:00 PM IST (+05:30)
+      const target = new Date("2026-12-23T19:00:00+05:30").getTime();
+      function tick() {
+        const diff = Math.max(0, target - Date.now());
+        document.getElementById("cd-d").textContent = String(Math.floor(diff / 86400000)).padStart(2, "0");
+        document.getElementById("cd-h").textContent = String(Math.floor((diff / 3600000) % 24)).padStart(2, "0");
+        document.getElementById("cd-m").textContent = String(Math.floor((diff / 60000) % 60)).padStart(2, "0");
+        document.getElementById("cd-s").textContent = String(Math.floor((diff / 1000) % 60)).padStart(2, "0");
+      }
+      tick();
+      setInterval(tick, 1000);
+    }
+
+    /* 6. ADD TO CALENDAR (.ICS) DOWNLOAD */
+    function downloadICS(key) {
+      const map = {
+        sangeet: { title: "Kaustubh & Tejal — Sangeet Ceremony", start: "20261222T123000Z", end: "20261222T163000Z", loc: "Jalgaon, Maharashtra" },
+        haldi: { title: "Kaustubh & Tejal — Haldi Ceremony", start: "20261223T023000Z", end: "20261223T053000Z", loc: "Jalgaon, Maharashtra" },
+        wedding: { title: "Kaustubh & Tejal — Mangal Parinay (Wedding)", start: "20261223T133000Z", end: "20261223T173000Z", loc: "Samarth Lawn, K.C. Park, Kanalda Road, Jalgaon" },
+        reception: { title: "Kaustubh & Tejal — Reception & Grand Dinner", start: "20261225T133000Z", end: "20261225T173000Z", loc: "Hotel Hira Palace, Darwha Road, Yavatmal" }
+      };
+      const ev = map[key];
+      const ics = [
+        "BEGIN:VCALENDAR",
+        "VERSION:2.0",
+        "PRODID:-//KaustubhTejal//BuddhistWedding//EN",
+        "BEGIN:VEVENT",
+        `DTSTART:${ev.start}`,
+        `DTEND:${ev.end}`,
+        `SUMMARY:${ev.title}`,
+        `LOCATION:${ev.loc}`,
+        "DESCRIPTION:Namo Buddhaya! Cordially inviting you to celebrate the Buddhist Wedding of Kaustubh & Tejal.",
+        "END:VEVENT",
+        "END:VCALENDAR"
+      ].join("\r\n");
+
+      const blob = new Blob([ics], { type: "text/calendar;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = `Kaustubh-Tejal-${key}.ics`;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(url);
+      showToast("Calendar invite (.ics) downloaded!");
+    }
+
+    /* 7. INTERACTIVE LOTUS BLESSINGS */
+    function showerLotusBlessings() {
+      blessingCount++;
+      document.getElementById("blessing-count").textContent = blessingCount;
+      for (let i = 0; i < 6; i++) {
+        setTimeout(() => {
+          const el = document.createElement("div");
+          el.className = "blessing-lotus-float text-2xl";
+          el.textContent = "🪷";
+          el.style.left = (15 + Math.random() * 70) + "%";
+          document.body.appendChild(el);
+          setTimeout(() => el.remove(), 3300);
+        }, i * 160);
+      }
+      showToast(currentLang === "mr" ? "आपले आशीर्वाद अर्पण झाले!" : "Lotus blessings sent!");
+    }
+
+    /* 8. REAL STUDIO PHOTO MANAGEMENT, LIGHTBOX & GITHUB EXPORT */
+    function applyStudioConfig() {
+      const cfg = window.STUDIO_CONFIG;
+      ["hero", "bride", "save"].forEach(key => {
+        const src = cfg.photos[key];
+        const mainImg = document.getElementById(`img-${key}`);
+        const galImg = document.getElementById(`gal-${key}`);
+        const fb = document.getElementById(`fallback-${key}`);
+        if (mainImg && src) {
+          mainImg.src = src;
+          mainImg.classList.remove("hidden", "grade-natural", "grade-golden", "grade-royal");
+          mainImg.classList.add(cfg.grade);
+          mainImg.style.objectPosition = `50% ${cfg.pos[key]}%`;
+          if (fb) fb.classList.add("hidden");
+        }
+        if (galImg && src) {
+          galImg.src = src;
+          galImg.classList.remove("grade-natural", "grade-golden", "grade-royal");
+          galImg.classList.add(cfg.grade);
+          galImg.style.objectPosition = `50% ${cfg.pos[key]}%`;
+        }
+      });
+    }
+
+    function showPhotoFallback(key) {
+      const img = document.getElementById(`img-${key}`);
+      const fb = document.getElementById(`fallback-${key}`);
+      if (img) img.classList.add("hidden");
+      if (fb) fb.classList.remove("hidden");
+    }
+
+    function triggerSlotUpload(key) {
+      const inp = document.getElementById(`input-${key}`);
+      if (inp) inp.click();
+    }
+
+    function compressAndLoadImage(file, key) {
+      const reader = new FileReader();
+      reader.onload = e => {
+        const img = new Image();
+        img.onload = () => {
+          const maxW = 1080;
+          const scale = Math.min(1, maxW / img.width);
+          const c = document.createElement("canvas");
+          c.width = Math.round(img.width * scale);
+          c.height = Math.round(img.height * scale);
+          c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
+          window.STUDIO_CONFIG.photos[key] = c.toDataURL("image/jpeg", 0.86);
+          const st = document.getElementById(`slot-status-${key}`);
+          if (st) st.textContent = "Loaded: " + file.name + " ✓";
+          applyStudioConfig();
+          showToast("Portrait updated!");
+        };
+        img.src = e.target.result;
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function handleSingleUpload(e, key) {
+      const file = e.target.files[0];
+      if (file) compressAndLoadImage(file, key);
+    }
+
+    function handleBatchUpload(e) {
+      const files = Array.from(e.target.files || []);
+      if (!files.length) return;
+      const unassigned = [];
+      files.forEach(f => {
+        const n = f.name.toLowerCase();
+        if (n.includes("0078")) compressAndLoadImage(f, "hero");
+        else if (n.includes("0074")) compressAndLoadImage(f, "bride");
+        else if (n.includes("0079")) compressAndLoadImage(f, "save");
+        else unassigned.push(f);
+      });
+      const fallbackOrder = ["hero", "bride", "save"];
+      unassigned.forEach((f, idx) => {
+        if (fallbackOrder[idx]) compressAndLoadImage(f, fallbackOrder[idx]);
+      });
+    }
+
+    function setPhotoGrade(grade) {
+      window.STUDIO_CONFIG.grade = grade;
+      applyStudioConfig();
+    }
+
+    function setPhotoPos(key, val) {
+      window.STUDIO_CONFIG.pos[key] = Number(val);
+      const lbl = document.getElementById(`val-pos-${key}`);
+      if (lbl) lbl.textContent = val + "%";
+      applyStudioConfig();
+    }
+
+    function toggleStudioDrawer(open) {
+      const d = document.getElementById("studio-drawer");
+      if (d) d.classList.toggle("open", open);
+    }
+
+    function openLightbox(src) {
+      if (!src) return;
+      document.getElementById("lightbox-img").src = src;
+      document.getElementById("lightbox-modal").classList.add("open");
+    }
+
+    function openLightboxByKey(key) {
+      openLightbox(window.STUDIO_CONFIG.photos[key]);
+    }
+
+    function closeLightbox() {
+      document.getElementById("lightbox-modal").classList.remove("open");
+    }
+
+    function exportHTML(bakePhotos) {
+      try {
+        const clone = document.documentElement.cloneNode(true);
+        const btn = clone.querySelector("#studio-setup-btn");
+        const drawer = clone.querySelector("#studio-drawer");
+        if (btn) btn.remove();
+        if (drawer) drawer.remove();
+
+        const doors = clone.querySelector("#royal-doors-overlay");
+        if (doors) doors.classList.remove("doors-parted");
+
+        const exportCfg = JSON.parse(JSON.stringify(window.STUDIO_CONFIG));
+        if (!bakePhotos) {
+          exportCfg.photos = {
+            hero: "./IMG-20261202-WA0078.jpg",
+            bride: "./IMG-20261202-WA0074.jpg",
+            save: "./IMG-20261202-WA0079.jpg"
+          };
+        }
+
+        const cfgScript = clone.querySelector("#studio-config-script");
+        if (cfgScript) {
+          cfgScript.textContent = `\n    window.STUDIO_CONFIG = ${JSON.stringify(exportCfg)};\n  `;
+        }
+
+        const html = "<!DOCTYPE html>\n" + clone.outerHTML;
+        const blob = new Blob([html], { type: "text/html;charset=utf-8" });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = "index.html";
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        URL.revokeObjectURL(url);
+        showToast(bakePhotos ? "Exported Self-Contained index.html!" : "Exported Lightweight index.html!");
+      } catch (err) {
+        showToast("Export failed. Please try again.");
+      }
+    }
+
+    function showToast(msg) {
+      const t = document.getElementById("toast-msg");
+      t.textContent = msg;
+      t.classList.add("show");
+      setTimeout(() => t.classList.remove("show"), 2600);
+    }
+
+    /* 9. SCROLL REVEAL & BOOT */
+    window.addEventListener("DOMContentLoaded", () => {
+      applyLanguage();
+      applyStudioConfig();
+      initPetalsCanvas();
+      initScratchCard();
+      bindScratchEvents();
+      renderDec2026Calendar();
+      startCountdown();
+
+      const io = new IntersectionObserver(entries => {
+        entries.forEach(e => {
+          if (e.isIntersecting) e.target.classList.add("visible");
+        });
+      }, { threshold: 0.1 });
+      document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+    });
+  </script>
+</body>
+</html>
